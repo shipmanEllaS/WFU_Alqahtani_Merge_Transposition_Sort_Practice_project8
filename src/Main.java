@@ -1,6 +1,6 @@
 /**********************************************************************************************
  * @file :  Main.java
- * @description : Sorts a list of games using two aproaches: transposition sort and merge sort.
+ * @description : Sorts a list of games using two approaches: transposition sort and merge sort.
  *                Merge sort is stored in "sortedDataset.txt" and transposition sort is stored
  *                in "sortedDataset2.txt".
  * @author : Ella Shipman
